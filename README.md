@@ -3,6 +3,7 @@
 ## Projects:
 - Arithmetic Logic Unit
 - Modulo 60 Counter
+- CPU
 
 ## To be Added:
-- CPU
+- Assembly Programming Examples
