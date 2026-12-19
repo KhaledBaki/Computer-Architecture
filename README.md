@@ -5,5 +5,8 @@
 - Modulo 60 Counter
 - CPU
 
-## To be Added:
-- Assembly Programming Examples
+## Assembly Code:
+- Multiplication Subroutine
+
+## Note:
+- The assembly code is written for Mano’s Basic Computer by M. Morris Mano. Check the repository README to see the list of assembly functions.
